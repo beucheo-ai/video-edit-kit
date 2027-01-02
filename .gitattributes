@@ -1,0 +1,13 @@
+# 줄바꿈·내용을 git이 바꾸지 않게 한다 (Windows autocrlf 대비). 글꼴 등 바이너리는 그대로.
+* -text
+*.woff2 binary
+*.ttf binary
+*.TTF binary
+*.otf binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.mov binary
+*.mp4 binary
+*.wav binary
+*.mp3 binary
